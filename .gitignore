@@ -1,0 +1,8 @@
+*
+!.gitignore
+!conversationqa.ipynb
+!requirements.txt
+
+.env
+.env.*
+.venv/
